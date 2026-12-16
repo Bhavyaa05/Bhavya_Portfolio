@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bhavya Dhoundeyal — Aspiring Software Developer</title>
+<meta name="description" content="Portfolio of Bhavya Dhoundeyal, an MCA student at Sir MVIT Bengaluru learning Java, OOP, DSA and databases.">
+<meta property="og:title" content="Bhavya Dhoundeyal — Aspiring Software Developer">
+<meta property="og:description" content="Building my foundation. Engineering my future.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07080c;--bg2:#0d0f16;--fg:#eceef5;--mute:#8b90a3;--line:#ffffff17;--a:#5b8cff;--b:#9b6bff;--c:#37e0ff;--glass:#ffffff08;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f7fb;--bg2:#fff;--fg:#10121a;--mute:#5d6377;--line:#0000001a;--glass:#00000006;color-scheme:light}}
+:root[data-theme="light"]{--bg:#f6f7fb;--bg2:#fff;--fg:#10121a;--mute:#5d6377;--line:#0000001a;--glass:#00000006;color-scheme:light}
+:root[data-theme="dark"]{--bg:#07080c;--bg2:#0d0f16;--fg:#eceef5;--mute:#8b90a3;--line:#ffffff17;--glass:#ffffff08;color-scheme:dark}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 'Space Grotesk',system-ui,sans-serif;overflow-x:hidden}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+canvas#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+a{color:inherit}
+.wrap{max-width:1080px;margin:auto;padding:0 24px}
+section{padding:110px 0;position:relative}
+.eyebrow{font:500 12px 'JetBrains Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--c);margin-bottom:14px}
+h2{font-size:clamp(30px,5vw,52px);line-height:1.1;letter-spacing:-.03em;margin-bottom:40px;max-width:16em}
+.grad{background:linear-gradient(100deg,var(--a),var(--b) 55%,var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;backdrop-filter:blur(16px);background:color-mix(in srgb,var(--bg) 70%,transparent);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:700;text-decoration:none;letter-spacing:-.02em}.logo i{color:var(--a);font-style:normal}
+.links{display:flex;gap:6px;align-items:center}
+.links a{padding:6px 12px;border-radius:99px;font-size:14px;color:var(--mute);text-decoration:none;transition:.25s}
+.links a:hover,.links a.on{color:var(--fg);background:var(--glass)}
+.ib{background:var(--glass);border:1px solid var(--line);color:var(--fg);width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:15px;transition:.25s}
+.ib:hover{border-color:var(--a)}
+#burger{display:none}
+@media(max-width:820px){#burger{display:block}.links{position:fixed;top:calc(60px + env(safe-area-inset-top,0px));left:0;right:0;background:var(--bg2);flex-direction:column;padding:16px;border-bottom:1px solid var(--line);transform:translateY(-130%);transition:.4s}.links.open{transform:none}}
+#hero{min-height:100vh;display:flex;align-items:center;padding-top:100px}
+.status{display:inline-flex;gap:10px;align-items:center;padding:7px 14px;border:1px solid var(--line);border-radius:99px;background:var(--glass);font-size:13px;color:var(--mute)}
+.dot{width:8px;height:8px;border-radius:50%;background:#3dff9a;box-shadow:0 0 0 0 #3dff9a88;animation:p 2s infinite}
+@keyframes p{70%{box-shadow:0 0 0 10px #0000}}
+h1{font-size:clamp(44px,10vw,124px);line-height:.95;letter-spacing:-.05em;margin:26px 0 22px;font-weight:700}
+h1 span{display:inline-block;animation:up 1s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(60px) rotateX(-40deg)}}
+.tag{font-size:clamp(20px,3vw,32px);max-width:20em;letter-spacing:-.02em;margin-bottom:14px}
+.sub{color:var(--mute);max-width:36em;margin-bottom:34px}
+.btn{display:inline-block;padding:14px 26px;border-radius:99px;text-decoration:none;font-weight:500;border:1px solid var(--line);transition:.3s;cursor:pointer;background:none;color:var(--fg);font:inherit;font-weight:500}
+.btn.p{background:linear-gradient(100deg,var(--a),var(--b));border:0;color:#fff;box-shadow:0 8px 40px #5b8cff44}
+.btn:hover{transform:translateY(-2px);border-color:var(--a)}
+.hero-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.codebox{display:none}}
+.codebox{border:1px solid var(--line);border-radius:14px;background:var(--glass);backdrop-filter:blur(14px);padding:20px;font-size:13px;line-height:1.8;transform:perspective(900px) rotateY(-10deg) rotateX(4deg);transition:transform .2s;box-shadow:0 30px 80px #5b8cff22}
+.codebox .k{color:var(--b)}.codebox .s{color:var(--c)}.codebox .m{color:var(--mute)}
+.tl{display:flex;gap:6px;margin-bottom:12px}.tl i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:50px}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+.about p{color:var(--mute);margin-bottom:16px;font-size:18px}.about p b{color:var(--fg);font-weight:500}
+.facts{display:grid;gap:12px;align-content:start}
+.fact{padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--glass)}
+.fact small{display:block;color:var(--c);font:12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.cat{border:1px solid var(--line);border-radius:14px;padding:24px;background:var(--glass);transition:.35s;position:relative;overflow:hidden}
+.cat:hover{border-color:var(--a);transform:translateY(-4px)}
+.cat::before{content:"";position:absolute;inset:0;background:radial-gradient(300px circle at var(--mx,50%) var(--my,0),#5b8cff1f,transparent 60%);opacity:0;transition:.3s}.cat:hover::before{opacity:1}
+.cat h3{font-size:14px;color:var(--mute);font-weight:500;margin-bottom:16px;letter-spacing:.08em;text-transform:uppercase}
+.sk{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px solid var(--line);gap:10px;position:relative}
+.seg{display:flex;gap:4px}.seg i{width:22px;height:5px;border-radius:3px;background:var(--line);transition:.5s}
+.seg i.f{background:linear-gradient(90deg,var(--a),var(--c))}
+.sk em{font:normal 12px 'JetBrains Mono',monospace;color:var(--mute)}
+.legend{margin-top:16px;color:var(--mute);font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.chip{padding:8px 16px;border:1px dashed var(--b);border-radius:99px;font-size:14px;color:var(--mute)}
+.timeline{position:relative;padding-left:34px;border-left:1px solid var(--line);margin-left:8px}
+.ev{position:relative;padding:0 0 38px;cursor:pointer}
+.ev::before{content:"";position:absolute;left:-42px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:2px solid var(--a);transition:.3s}
+.ev:hover::before,.ev.now::before{background:var(--c);box-shadow:0 0 20px var(--c)}
+.ev small{font:13px 'JetBrains Mono',monospace;color:var(--c)}
+.ev h3{font-size:22px;letter-spacing:-.02em}
+.ev p{color:var(--mute);max-height:0;overflow:hidden;transition:max-height .5s}.ev.open p,.ev:hover p{max-height:120px}
+.empty{border:1px dashed var(--line);border-radius:18px;padding:70px 24px;text-align:center;background:radial-gradient(circle at 50% 0,#9b6bff18,transparent 60%)}
+.empty h3{font-size:clamp(24px,4vw,38px);margin:14px 0 8px}.empty p{color:var(--mute);max-width:30em;margin:auto}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.pc{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--glass)}
+.pc .img{height:160px;background:linear-gradient(135deg,#5b8cff33,#9b6bff33) center/cover}
+.pc div.b{padding:20px}.badge{font:11px 'JetBrains Mono',monospace;padding:3px 10px;border-radius:99px;border:1px solid var(--a);color:var(--a)}
+.road{display:grid;gap:12px}
+.rd{display:grid;grid-template-columns:30px 1fr auto;gap:16px;align-items:center;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--glass);cursor:pointer;transition:.3s}
+.rd:hover{border-color:var(--a)}.rd .n{color:var(--mute);font:13px 'JetBrains Mono',monospace}
+.rd h3{font-size:18px;font-weight:500}.rd p{color:var(--mute);font-size:14px}
+.st{font:12px 'JetBrains Mono',monospace;padding:4px 12px;border-radius:99px;background:var(--glass);border:1px solid var(--line)}
+.st.learning{color:var(--c);border-color:var(--c)}.st.next{color:var(--mute)}.st.practising{color:#3dff9a;border-color:#3dff9a}
+.beyond{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.bc{padding:26px;border:1px solid var(--line);border-radius:14px;background:var(--glass);transition:.4s}
+.bc:hover{transform:translateY(-6px) rotate(-.5deg);border-color:var(--b)}
+.bc span{font-size:28px}.bc h3{margin:12px 0 6px;font-size:18px}.bc p{color:var(--mute);font-size:14px}
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:50px}
+@media(max-width:820px){.contact{grid-template-columns:1fr}}
+.cl{display:grid;gap:12px;margin-bottom:24px}
+.cl a,.cl div{display:flex;justify-content:space-between;padding:16px 20px;border:1px solid var(--line);border-radius:12px;text-decoration:none;background:var(--glass);transition:.3s}
+.cl a:hover{border-color:var(--a)}.cl small{color:var(--mute)}
+form{display:grid;gap:14px}
+label{font-size:13px;color:var(--mute);display:grid;gap:6px}
+input,textarea{background:var(--glass);border:1px solid var(--line);border-radius:10px;padding:13px 14px;color:var(--fg);font:inherit;transition:.25s}
+input:focus,textarea:focus{outline:0;border-color:var(--a);box-shadow:0 0 0 3px #5b8cff2a}
+#fmsg{font-size:13px;color:var(--c);min-height:20px}
+.term{border:1px solid var(--line);border-radius:14px;background:#05060a;color:#d7dbea;overflow:hidden;font-size:13px}
+.term .bar{padding:10px 16px;border-bottom:1px solid #ffffff14;color:#8b90a3;display:flex;gap:6px;align-items:center}.term .bar i{width:10px;height:10px;border-radius:50%;background:#ffffff22}
+#out{height:240px;overflow:auto;padding:16px;white-space:pre-wrap}
+.pr{display:flex;gap:8px;padding:0 16px 16px}.pr b{color:var(--c)}
+#cmd{flex:1;background:none;border:0;color:inherit;font:inherit;padding:0;box-shadow:none}
+footer{padding:50px 0;border-top:1px solid var(--line);color:var(--mute);font-size:14px;text-align:center}
+#top{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));opacity:0;pointer-events:none;transform:translateY(20px);z-index:40;width:46px;height:46px}
+#top.show{opacity:1;pointer-events:auto;transform:none}
+#cur,#cur2{position:fixed;top:0;left:0;pointer-events:none;z-index:100;border-radius:50%;mix-blend-mode:difference}
+#cur{width:8px;height:8px;background:#fff;margin:-4px 0 0 -4px}
+#cur2{width:38px;height:38px;border:1px solid #fff;margin:-19px 0 0 -19px;transition:width .25s,height .25s,margin .25s}
+#cur2.big{width:64px;height:64px;margin:-32px 0 0 -32px}
+@media(hover:none){#cur,#cur2{display:none}}
+@media(hover:hover){body.cc,body.cc a,body.cc button{cursor:none}}
+#loader{position:fixed;inset:0;background:var(--bg);z-index:200;display:grid;place-content:center;justify-items:center;gap:20px;transition:opacity .8s,visibility .8s}
+#loader.done{opacity:0;visibility:hidden}
+#loader b{font-size:42px;letter-spacing:-.04em}
+.bar2{width:180px;height:2px;background:var(--line);overflow:hidden}.bar2 i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--a),var(--c));animation:ld 1.6s forwards}
+@keyframes ld{to{width:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="loader"><b class="grad">BD</b><div class="bar2"><i></i></div><small class="mono" style="color:var(--mute)">compiling portfolio…</small></div>
+<canvas id="bg" aria-hidden="true"></canvas><div id="cur"></div><div id="cur2"></div>
+<nav><div class="wrap"><a class="logo" href="#hero">bhavya<i>.</i>dev</a>
+<div class="links" id="links"></div>
+<div style="display:flex;gap:8px"><button class="ib" id="snd" aria-label="Toggle sound (off)" title="Sound">🔇</button><button class="ib" id="thm" aria-label="Toggle theme">◐</button><button class="ib" id="burger" aria-label="Menu">☰</button></div></div></nav>
+<main>
+<section id="hero"><div class="wrap hero-grid"><div>
+<div class="status"><span class="dot"></span><span id="stat"></span></div>
+<h1 id="name" aria-label="Bhavya Dhoundeyal"></h1>
+<p class="tag grad" id="headline"></p><p class="sub" id="support"></p>
+<a class="btn p" href="#projects">Explore My Work</a> <a class="btn" href="#contact">Let’s Connect</a> <a class="btn" id="resume" href="#">Download Resume</a></div>
+<div class="codebox mono" id="cbox" aria-hidden="true"><div class="tl"><i></i><i></i><i></i></div><div id="code"></div></div></div></section>
+<section id="about"><div class="wrap"><div class="eyebrow">01 / About</div><h2 class="reveal">Curious by default. <span class="grad">Learning in public.</span></h2>
+<div class="about"><div class="reveal" id="aboutText"></div><div class="facts reveal" id="facts"></div></div></div></section>
+<section id="skills"><div class="wrap"><div class="eyebrow">02 / Skills</div><h2 class="reveal">Honest about where I am. <span class="grad">Clear on where I’m going.</span></h2>
+<div class="cats reveal" id="cats"></div><p class="legend mono">▰ Exploring &nbsp; ▰▰ Learning &nbsp; ▰▰▰ Practising — stages, not scores.</p>
+<h3 style="margin-top:44px;font-weight:500">Currently exploring</h3><div class="chips" id="explore"></div></div></section>
+<section id="journey"><div class="wrap"><div class="eyebrow">03 / Journey</div><h2 class="reveal">The path so far.</h2><div class="timeline reveal" id="tl"></div></div></section>
+<section id="projects"><div class="wrap"><div class="eyebrow">04 / Projects</div><h2 class="reveal">Work in the making.</h2><div id="proj" class="reveal"></div>
+<p class="legend mono" style="margin-top:18px">Add projects in <b>CONFIG.projects</b> — cards appear here automatically.</p></div></section>
+<section id="learning"><div class="wrap"><div class="eyebrow">05 / Learning</div><h2 class="reveal">The roadmap. <span class="grad">Click to update.</span></h2><div class="road reveal" id="road"></div></div></section>
+<section id="beyond"><div class="wrap"><div class="eyebrow">06 / Beyond Code</div><h2 class="reveal">What keeps me curious.</h2><div class="beyond reveal" id="bey"></div></div></section>
+<section id="terminal"><div class="wrap"><div class="eyebrow">07 / Terminal</div><h2 class="reveal">Ask the terminal.</h2>
+<div class="term mono reveal"><div class="bar"><i></i><i></i><i></i>&nbsp;visitor@bhavya ~</div><div id="out" aria-live="polite" role="log"></div><div class="pr"><b>$</b><input id="cmd" aria-label="Terminal command" autocomplete="off" spellcheck="false" placeholder="type help"></div></div></div></section>
+<section id="contact"><div class="wrap"><div class="eyebrow">08 / Contact</div><h2 class="reveal">Let’s build something <span class="grad">meaningful.</span></h2>
+<div class="contact reveal"><div><div class="cl" id="cl"></div></div>
+<form id="f"><label>Name<input required name="name" autocomplete="name"></label><label>Email<input required type="email" name="email" autocomplete="email"></label><label>Subject<input required name="subject"></label><label>Message<textarea required rows="5" name="message"></textarea></label><button class="btn p" type="submit">Send Message</button><div id="fmsg" role="status"></div></form></div></div></section>
+</main>
+<footer><div class="wrap">© <span id="yr"></span> Bhavya Dhoundeyal · Built while learning.</div></footer>
+<button class="ib" id="top" aria-label="Back to top">↑</button>
+<script>
+/* ===== CENTRAL CONFIG — edit only this block to update the site ===== */
+const CONFIG={
+ name:"Bhavya Dhoundeyal",
+ headline:"Building My Foundation. Engineering My Future.",
+ support:"An aspiring software developer exploring Java, problem-solving, databases, and the art of building meaningful technology.",
+ status:"Currently Learning Java & OOP",
+ about:["I’m a <b>BCA graduate</b> currently pursuing <b>MCA at Sir M. Visvesvaraya Institute of Technology, Bengaluru</b>.","I’m interested in software development, programming, databases, and understanding how technology works behind the scenes.","Currently, I’m strengthening my Java fundamentals, learning Object-Oriented Programming, and improving my problem-solving through data structures and algorithms.","My goal is to become a capable software developer by consistently learning, experimenting, and building real-world projects."],
+ facts:[["Education","MCA · Sir MVIT, Bengaluru"],["Background","BCA Graduate (2022–2025)"],["Focus","Java · OOP · DSA"],["Stage","Beginner, building steadily"]],
+ /* level: 1 Exploring, 2 Learning, 3 Practising */
+ skills:[
+  {cat:"Programming",items:[{n:"Java",l:2,t:"Beginner"},{n:"Python",l:1,t:"Basic"}]},
+  {cat:"Database",items:[{n:"Microsoft SQL Server (T-SQL)",l:2,t:"Medium"}]},
+  {cat:"CS Fundamentals",items:[{n:"Arrays",l:2,t:"Learning"},{n:"Linear Search",l:2,t:"Learning"},{n:"Binary Search",l:2,t:"Learning"},{n:"Basic Problem Solving",l:2,t:"Learning"},{n:"OOP",l:1,t:"Currently learning"}]}],
+ exploring:["Data Structures","Object-Oriented Design","Artificial Intelligence basics"],
+ timeline:[{y:"2022–2025",t:"Bachelor of Computer Applications",d:"Built the foundation in computing and programming."},{y:"2025",t:"Exploring opportunities",d:"Started exploring professional opportunities and practical technology skills."},{y:"2026",t:"Started MCA",d:"Joined Sir M. Visvesvaraya Institute of Technology, Bengaluru."},{y:"Present",t:"Java OOP & DSA",d:"Strengthening programming fundamentals every day.",now:true}],
+ /* status: "in-progress" | "completed" · fields: title, desc, tech[], github, demo, image */
+ projects:[],
+ roadmap:[{t:"Java Programming",d:"Syntax, control flow, arrays, searching",s:"learning"},{t:"Object-Oriented Programming",d:"Classes, objects, inheritance, polymorphism",s:"learning"},{t:"Data Structures & Algorithms",d:"Building on search into deeper structures",s:"learning"},{t:"SQL & Database Management",d:"MSSQL queries and database basics",s:"learning"},{t:"Problem Solving",d:"Regular practice, one problem at a time",s:"practising"}],
+ beyond:[["🛰️","Emerging technologies","Following what’s new and asking why it matters."],["🧠","Understanding AI","Learning how modern AI systems actually work."],["🧪","Software experiments","Turning small ideas into small experiments."],["⚙️","How systems work","Curious about what happens under the hood."]],
+ social:{email:"bhavyadhoundeyal5678@gmail.com",linkedin:"https://www.linkedin.com/in/bhavya-dhoundeyal-084895281/",github:"https://github.com/Bhavyaa05"}, /* leave "" for placeholder */
+ resume:"", /* URL to your resume PDF */
+ formEndpoint:"" /* paste your Formspree / Web3Forms URL here to receive messages in your inbox */
+};
+/* ===== Engine ===== */
+const $=s=>document.querySelector(s),H=(id,h)=>$(id).innerHTML=h;
+const sec=["about","skills","journey","projects","learning","beyond","terminal","contact"];
+H("#links",sec.map(s=>`<a href="#${s}">${s[0].toUpperCase()+s.slice(1)}</a>`).join(""));
+$("#stat").textContent=CONFIG.status;$("#headline").textContent=CONFIG.headline;$("#support").textContent=CONFIG.support;$("#yr").textContent=new Date().getFullYear();
+H("#name",CONFIG.name.split(" ").map((w,i)=>`<span style="animation-delay:${1.7+i*.15}s">${w}</span>`).join("<br>"));
+H("#code",`<span class="m">// bhavya.java</span><br><span class="k">class</span> Developer {<br>&nbsp;&nbsp;<span class="k">String</span> status = <span class="s">"learning"</span>;<br>&nbsp;&nbsp;<span class="k">void</span> grow() {<br>&nbsp;&nbsp;&nbsp;&nbsp;learn(<span class="s">"OOP"</span>);<br>&nbsp;&nbsp;&nbsp;&nbsp;practise(<span class="s">"DSA"</span>);<br>&nbsp;&nbsp;&nbsp;&nbsp;build();<br>&nbsp;&nbsp;}<br>}<span id="caret">▍</span>`);
+H("#aboutText",CONFIG.about.map(p=>`<p>${p}</p>`).join(""));
+H("#facts",CONFIG.facts.map(f=>`<div class="fact"><small>${f[0]}</small>${f[1]}</div>`).join(""));
+H("#cats",CONFIG.skills.map(c=>`<div class="cat"><h3>${c.cat}</h3>${c.items.map(i=>`<div class="sk"><span>${i.n}</span><span style="display:flex;gap:12px;align-items:center"><em>${i.t}</em><span class="seg">${[1,2,3].map(n=>`<i data-f="${n<=i.l}"></i>`).join("")}</span></span></div>`).join("")}</div>`).join(""));
+H("#explore",CONFIG.exploring.map(e=>`<span class="chip">${e}</span>`).join(""));
+H("#tl",CONFIG.timeline.map(e=>`<div class="ev ${e.now?"now":""}"><small>${e.y}</small><h3>${e.t}</h3><p>${e.d}</p></div>`).join(""));
+document.querySelectorAll(".ev").forEach(e=>e.onclick=()=>e.classList.toggle("open"));
+const P=CONFIG.projects;
+H("#proj",P.length?`<div class="pgrid">${P.map(p=>`<article class="pc"><div class="img" ${p.image?`style="background-image:url('${p.image}')"`:""}></div><div class="b"><span class="badge">${p.status==="completed"?"Completed":"In Progress"}</span><h3 style="margin:10px 0 6px">${p.title}</h3><p style="color:var(--mute);font-size:14px">${p.desc}</p><p class="mono" style="font-size:12px;margin:10px 0;color:var(--c)">${(p.tech||[]).join(" · ")}</p>${p.github?`<a href="${p.github}" target="_blank" rel="noopener">GitHub</a> `:""}${p.demo?`<a href="${p.demo}" target="_blank" rel="noopener">Live demo</a>`:""}</div></article>`).join("")}</div>`:`<div class="empty"><div class="mono" style="font-size:40px;color:var(--b)">{ }</div><h3 class="grad">The next idea is taking shape.</h3><p>No filler repositories here. Real projects will land as they’re built — with screenshots, stack, code and live demos.</p></div>`);
+const stages=["next","learning","practising"];
+H("#road",CONFIG.roadmap.map((r,i)=>`<div class="rd" tabindex="0" data-i="${i}"><span class="n">0${i+1}</span><div><h3>${r.t}</h3><p>${r.d}</p></div><span class="st ${r.s}">${r.s}</span></div>`).join(""));
+document.querySelectorAll(".rd").forEach(el=>el.onclick=()=>{const r=CONFIG.roadmap[el.dataset.i];r.s=stages[(stages.indexOf(r.s)+1)%3];const s=el.querySelector(".st");s.className="st "+r.s;s.textContent=r.s;beep(520)});
+H("#bey",CONFIG.beyond.map(b=>`<div class="bc"><span>${b[0]}</span><h3>${b[1]}</h3><p>${b[2]}</p></div>`).join(""));
+const S=CONFIG.social,ph=(k,v,u)=>v?`<a href="${u}" target="_blank" rel="noopener"><span>${k}</span><small>${v}</small></a>`:`<div><span>${k}</span><small>Add in CONFIG.social.${k.toLowerCase()}</small></div>`;
+H("#cl",ph("Email",S.email,"mailto:"+S.email)+ph("LinkedIn",S.linkedin,S.linkedin)+ph("GitHub",S.github,S.github));
+if(CONFIG.resume)$("#resume").href=CONFIG.resume;else $("#resume").onclick=e=>{e.preventDefault();e.target.textContent="Resume coming soon"};
+$("#f").onsubmit=async e=>{e.preventDefault();const f=e.target,d=new FormData(f),m=$("#fmsg");if(CONFIG.formEndpoint){m.textContent="Sending…";try{const r=await fetch(CONFIG.formEndpoint,{method:"POST",body:d,headers:{Accept:"application/json"}});if(!r.ok)throw 0;m.textContent="Thanks! Your message was sent.";f.reset();return}catch(x){m.textContent="Couldn’t send directly — opening your mail app instead."}}else m.textContent="Opening your mail app…";if(S.email)location.href=`mailto:${S.email}?subject=${encodeURIComponent(d.get("subject"))}&body=${encodeURIComponent(d.get("message")+"\n\n— "+d.get("name")+" ("+d.get("email")+")")}`};
+/* terminal */
+const out=$("#out"),skl=()=>CONFIG.skills.map(c=>c.cat+": "+c.items.map(i=>i.n+" ("+i.t+")").join(", ")).join("\n");
+const cmds={help:()=>"Commands: help, about, skills, projects, contact, learning, clear",about:()=>CONFIG.name+" — BCA graduate, MCA student at Sir MVIT Bengaluru. Aspiring software developer.",skills:skl,projects:()=>P.length?P.map(p=>"• "+p.title+" ["+p.status+"]").join("\n"):"No projects yet — the next idea is taking shape.",contact:()=>"Email: "+(S.email||"coming soon")+"\nLinkedIn: "+(S.linkedin||"coming soon")+"\nGitHub: "+(S.github||"coming soon"),learning:()=>CONFIG.roadmap.map(r=>"• "+r.t+" — "+r.s).join("\n"),clear:()=>{out.textContent="";return""}};
+out.textContent="Welcome. Type 'help' to begin.\n";
+$("#cmd").onkeydown=e=>{if(e.key!=="Enter")return;const v=e.target.value.trim().toLowerCase();e.target.value="";if(!v)return;const r=cmds[v]?cmds[v]():"command not found: "+v+" (try 'help')";if(v!=="clear")out.textContent+="$ "+v+"\n"+r+"\n\n";out.scrollTop=out.scrollHeight;beep(380)};
+/* sound (off by default) */
+let on=false,ac;function beep(f){if(!on)return;try{ac=ac||new AudioContext();const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f;g.gain.value=.03;o.connect(g);g.connect(ac.destination);o.start();g.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+.15);o.stop(ac.currentTime+.16)}catch(e){}}
+$("#snd").onclick=e=>{on=!on;e.target.textContent=on?"🔊":"🔇";e.target.setAttribute("aria-label","Toggle sound ("+(on?"on":"off")+")");beep(660)};
+/* theme */
+try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}
+$("#thm").onclick=()=>{const d=document.documentElement,cur=d.dataset.theme||(matchMedia("(prefers-color-scheme:light)").matches?"light":"dark"),n=cur==="dark"?"light":"dark";d.dataset.theme=n;try{localStorage.setItem("theme",n)}catch(e){}};
+$("#burger").onclick=()=>$("#links").classList.toggle("open");
+$("#links").onclick=()=>$("#links").classList.remove("open");
+$("#top").onclick=()=>scrollTo({top:0});
+/* scroll */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");e.target.querySelectorAll("[data-f]").forEach(s=>{if(s.dataset.f==="true")s.classList.add("f")});io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll(".reveal").forEach(e=>io.observe(e));
+addEventListener("scroll",()=>{$("#top").classList.toggle("show",scrollY>600);let c="";sec.forEach(s=>{if($("#"+s).getBoundingClientRect().top<200)c=s});document.querySelectorAll(".links a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+c))},{passive:true});
+setTimeout(()=>$("#loader").classList.add("done"),1800);
+/* cursor + effects */
+let mx=innerWidth/2,my=innerHeight/2,rx=mx,ry=my;
+if(matchMedia("(hover:hover)").matches){document.body.classList.add("cc");addEventListener("mousemove",e=>{mx=e.clientX;my=e.clientY;$("#cur").style.transform=`translate(${mx}px,${my}px)`;const cb=$("#cbox");if(cb)cb.style.transform=`perspective(900px) rotateY(${-10+(mx/innerWidth-.5)*10}deg) rotateX(${4-(my/innerHeight-.5)*8}deg)`});
+document.addEventListener("mouseover",e=>$("#cur2").classList.toggle("big",!!e.target.closest("a,button,.rd,.ev,input,textarea")));
+(function l(){rx+=(mx-rx)*.15;ry+=(my-ry)*.15;$("#cur2").style.transform=`translate(${rx}px,${ry}px)`;requestAnimationFrame(l)})()}
+document.querySelectorAll(".cat").forEach(c=>c.onmousemove=e=>{const r=c.getBoundingClientRect();c.style.setProperty("--mx",e.clientX-r.left+"px");c.style.setProperty("--my",e.clientY-r.top+"px")});
+/* background: constellation */
+const cv=$("#bg"),cx=cv.getContext("2d");let W,Hh,pts=[];
+function rs(){W=cv.width=innerWidth;Hh=cv.height=innerHeight;pts=Array.from({length:Math.min(80,W/16|0)},()=>({x:Math.random()*W,y:Math.random()*Hh,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3}))}
+rs();addEventListener("resize",rs);
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+(function d(){cx.clearRect(0,0,W,Hh);const g=cx.createRadialGradient(W*.75,Hh*.1,0,W*.75,Hh*.1,W*.6);g.addColorStop(0,"#5b8cff1c");g.addColorStop(1,"#0000");cx.fillStyle=g;cx.fillRect(0,0,W,Hh);
+const dk=getComputedStyle(document.documentElement).colorScheme==="dark",col=dk?"140,160,255":"60,80,200";
+pts.forEach((p,i)=>{if(!still){p.x+=p.vx;p.y+=p.vy}if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>Hh)p.vy*=-1;
+const dx=p.x-mx,dy=p.y-my,dm=Math.hypot(dx,dy);if(dm<120&&!still){p.x+=dx/dm*1.2;p.y+=dy/dm*1.2}
+cx.fillStyle=`rgba(${col},.6)`;cx.fillRect(p.x,p.y,2,2);
+for(let j=i+1;j<pts.length;j++){const q=pts[j],m=Math.hypot(p.x-q.x,p.y-q.y);if(m<130){cx.strokeStyle=`rgba(${col},${.13*(1-m/130)})`;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}}});
+requestAnimationFrame(d)})();
+</script>
+</body>
+</html>
